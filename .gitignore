@@ -1,0 +1,121 @@
+# =========================
+
+# Build e compilação
+
+# =========================
+
+bin/
+obj/
+out/
+publish/
+
+# =========================
+
+# Visual Studio / VS Code
+
+# =========================
+
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =========================
+
+# Arquivos temporários
+
+# =========================
+
+*.log
+*.tmp
+*.temp
+*.cache
+
+# =========================
+
+# NuGet
+
+# =========================
+
+*.nupkg
+packages/
+!packages/build/
+*.snupkg
+
+# =========================
+
+# ASP.NET / Web
+
+# =========================
+
+wwwroot/lib/
+node_modules/
+
+# =========================
+
+# Configurações sensíveis
+
+# =========================
+
+appsettings.Development.json
+appsettings.*.json
+
+# (opcional: se tiver secrets)
+
+secrets.json
+
+# =========================
+
+# IIS / publicação
+
+# =========================
+
+*.Publish.xml
+*.pubxml
+*.publishproj
+
+# =========================
+
+# Sistema operacional
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Rider / JetBrains
+
+# =========================
+
+.idea/
+*.sln.iml
+
+# =========================
+
+# Testes
+
+# =========================
+
+TestResults/
+coverage/
+
+# =========================
+
+# Docker (se usar)
+
+# =========================
+
+docker-compose.override.yml
+
+# =========================
+
+# Outros
+
+# =========================
+
+*.vsidx
+
